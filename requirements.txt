@@ -6,3 +6,4 @@ requests
 openpyxl
 jupyterlab
 ipykernel
+scikit-learn

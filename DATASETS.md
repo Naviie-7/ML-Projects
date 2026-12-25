@@ -34,3 +34,15 @@ Source: [UCI Online Retail](https://archive.ics.uci.edu/dataset/352/online+retai
 ## CartPole
 
 No dataset download is needed. Install `requirements-rl.txt`; experience is collected from the `CartPole-v1` Gymnasium environment during training.
+
+## Ames Housing
+
+Download `train.csv` from the [Kaggle House Prices competition](https://www.kaggle.com/c/house-prices-advanced-regression-techniques) into the repository root. Kaggle requires signing in and accepting the competition rules.
+
+## Salary data
+
+`salary_data.csv` has 30 rows with `YearsExperience` and `Salary` columns. Place it in the repository root.
+
+## Breast cancer and regularisation
+
+No download is needed: the breast cancer data comes with scikit-learn, and the regularisation data is generated in the notebook.
