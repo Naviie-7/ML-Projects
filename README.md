@@ -1,6 +1,6 @@
 # ML Projects
 
-Eight hands-on machine learning projects by Navya Barnwal, exploring anomaly detection, recommendation systems, customer segmentation, reinforcement learning, classification, and regression. The notebooks emphasize building the underlying algorithms and inspecting their behavior through metrics and plots.
+Eleven hands-on machine learning projects by Navya Barnwal, exploring anomaly detection, recommendation systems, customer segmentation, reinforcement learning, classification, regression, tree ensembles, and neural networks. The notebooks emphasize building the underlying algorithms and inspecting their behavior through metrics and plots.
 
 ## Projects
 
@@ -14,6 +14,9 @@ Eight hands-on machine learning projects by Navya Barnwal, exploring anomaly det
 | Ridge regularisation | [Regularisation.ipynb](Regularisation.ipynb) | Polynomial regression, overfitting, bias-variance tradeoff | [README](docs/regularisation.md) |
 | House price regression | [House_Price_Regression.ipynb](House_Price_Regression.ipynb) | Feature engineering, ridge, lasso, cross-validation | [README](docs/house-price-regression.md) |
 | Salary prediction | [Salary_Predictor.ipynb](Salary_Predictor.ipynb) | Linear regression, cost function, gradient descent | [README](docs/salary-predictor.md) |
+| Decision trees and ensembles | [Decision_Trees.ipynb](Decision_Trees.ipynb) | Decision tree, random forest, gradient boosting from scratch | [README](docs/decision-trees.md) |
+| Digit recognition | [Neural_Networks.ipynb](Neural_Networks.ipynb) | NumPy forward pass, softmax, Keras training | [README](docs/neural-networks.md) |
+| Activation comparison | [NN_Training.ipynb](NN_Training.ipynb) | ReLU vs sigmoid, Fashion-MNIST | [README](docs/nn-training.md) |
 
 ## Getting started
 
@@ -36,6 +39,8 @@ For CartPole, install the additional dependencies instead:
 ```sh
 python -m pip install -r requirements-rl.txt
 ```
+
+For the two neural network notebooks, install `requirements-nn.txt`.
 
 Prepare data as described in [DATASETS.md](DATASETS.md), then launch:
 
@@ -63,10 +68,14 @@ ML-Projects/
   Regularisation.ipynb
   House_Price_Regression.ipynb
   Salary_Predictor.ipynb
+  Decision_Trees.ipynb
+  Neural_Networks.ipynb
+  NN_Training.ipynb
   README.md
   DATASETS.md
   requirements.txt
   requirements-rl.txt
+  requirements-nn.txt
   docs/                       # Project READMEs and saved figures
   scripts/download_datasets.py
 ```
